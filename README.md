@@ -17,7 +17,7 @@ Experiencia de realidad virtual ambientada en una mazmorra medieval gobernada po
 - **Puerta de entrada:** está cerrada hasta que el jugador acciona con el mando la palanca de al lado, y entonces sube despacio.
 - **Puertas entre salas:** se abren solas al acercarse, con colliders que detectan al jugador.
 - **Mono:** recorre y salta alrededor de una mesa, animado con keyframes.
-- **Personaje de la entrada:** una mujer a la que los animales obligan a hacer flexiones. Su animación sale de una captura de movimiento real, aplicada en Blender a un modelo con rigging automático.
+- **Personaje de la entrada:** una mujer a la que los animales obligan a hacer sentadillas. Su animación sale de una captura de movimiento real, aplicada en Blender a un modelo con rigging automático.
 
 ## Bocetos
 
