@@ -1,4 +1,4 @@
-# El castillo del mono, realidad virtual con Unity
+# Realidad virtual con Unity: el castillo del mono
 
 [![Tecnologías](https://skillicons.dev/icons?i=unity,cs)](https://skillicons.dev)
 
@@ -32,7 +32,7 @@ Experiencia de realidad virtual ambientada en una mazmorra medieval gobernada po
 |---|---|
 | `Memoria VR.pdf` | Memoria: entorno, storyboards y recursos utilizados |
 | `boceto.png, cerdo.png, mono.png` | Plano de la mazmorra y bocetos de los personajes |
-| `docs/` | Imágenes del README |
+| `docs/` | Imágenes del README: la cabecera, sacada del vídeo de la escena, y los bocetos recortados |
 
 > Este repo recoge la memoria y los bocetos; el proyecto de Unity no está incluido.
 
