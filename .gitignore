@@ -1,0 +1,22 @@
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+.vs/
+*.csproj
+*.sln
+.DS_Store
+
+# Modelos de terceros: no se pueden redistribuir (enlaces en el README)
+BasicVR/Assets/Asset/
+BasicVR/Assets/Source File/
+BasicVR/Assets/Material/
+BasicVR/Assets/Spider_Monkey*/*
+!BasicVR/Assets/Spider_Monkey*/*.meta
+BasicVR/Assets/Textures/*
+!BasicVR/Assets/Textures/*.meta
+BasicVR/Assets/**/*.fbx
+!BasicVR/Assets/Samples/**
